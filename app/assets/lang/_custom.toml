@@ -1,0 +1,20 @@
+# Custom Language File for Launcher Customizer
+
+[ejs.app]
+title = "모겜RPG"
+
+[ejs.landing]
+mediaGitHubURL = "https://github.com/0-bird/Mogam_RPG"
+mediaXURL = "#"
+mediaInstagramURL = "#"
+mediaYouTubeURL = "#"
+mediaDiscordURL = "https://discord.gg/xTVE6QexAR"
+
+[ejs.settings]
+sourceGithubLink = "https://github.com/0-bird/Mogam_RPG"
+supportLink = "https://github.com/0-bird/Mogam_RPG/issues"
+
+[ejs.welcome]
+welcomeHeader = "모겜RPG에 오신 것을 환영합니다."
+welcomeDescription = "해당 런처는 '아이곰(discord: babybear7)'에 의해 제작되었습니다."
+welcomeDescCTA = "몇번만 더 클릭하시면 됩니다!"
